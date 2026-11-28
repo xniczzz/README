@@ -1,50 +1,64 @@
-<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:08000F,40:3D087A,100:9B4DFF&height=200&section=header&text=XNiczzz&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=DEVELOPER%20%7C%20LUA%20%7C%20LUAU&descAlignY=62&descSize=17&animation=fadeIn"/>XNiczzz
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:090014,50:3B087A,100:8A2BE2&height=180&section=header&text=XNiczzz&fontSize=60&fontColor=FFFFFF&fontAlignY=45&desc=DEVELOPER%20%7C%20LUA%20%7C%20LUAU&descSize=14&descAlignY=68" width="100%" />XNiczzz
 
 Developer · Designer · Creator
 
-Turning ideas into code and creating things that matter.
+Transforming ideas into code and creating things that matter.
 
-""GitHub" (https://img.shields.io/badge/GitHub-XNiczzz-8A2BE2?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/XNiczzz)
-""Profile Views" (https://komarev.com/ghpvc/?username=XNiczzz&color=8A2BE2&style=for-the-badge&label=PROFILE+VIEWS)" (https://github.com/XNiczzz)
-
-</div>---
-
-About Me
-
-Hello! I'm XNiczzz, a developer passionate about programming, interface design and technology.
-
-- Lua and Luau developer.
-- Owner, Developer and Founder of NCZM HUB.
-- Roblox scripting and interface development.
-- UI/UX design and custom tools.
-- Always exploring new technologies and building new projects.
-
-My goal is to create useful, creative and well-designed projects.
-
-Tech Stack
-
-<div align="center">Languages
-
-<img src="https://skillicons.dev/icons?i=lua,js,ts,html,css,python&theme=dark" />Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=github,vscode,git,robloxstudio&theme=dark" /></div>Featured Projects
-
-<div align="center"><a href="https://github.com/XNiczzz/UIS">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=XNiczzz&repo=UIS&theme=midnight-purple&hide_border=true&border_radius=12" />
-</a></div>Explore more projects on my "GitHub profile" (https://github.com/XNiczzz).
-
-GitHub Statistics
-
-<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=XNiczzz&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github&include_all_commits=true"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=XNiczzz&layout=compact&theme=midnight-purple&hide_border=true"/><br/><img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=XNiczzz&theme=midnight-purple&hide_border=true"/></div>Contribution Activity
-
-<div align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=XNiczzz&theme=high-contrast&bg_color=0D0615&color=B77AFF&line=8A2BE2&point=FFFFFF&area=true&hide_border=true"/></div>---
-
-<div align="center">Let's Build Something Great.
-
-XNiczzz
-
-Code. Create. Innovate.
+Transformando ideias em código e criando coisas que importam.
 
 <a href="https://github.com/XNiczzz">
-<img src="https://img.shields.io/badge/Follow%20me-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
-</a><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9B4DFF,100:08000F&height=110&section=footer"/></div>
+  <img src="https://img.shields.io/badge/GitHub-XNiczzz-8A2BE2?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<img src="https://komarev.com/ghpvc/?username=XNiczzz&color=8A2BE2&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/></div>---
+
+About Me | Sobre mim
+
+EN: Hello! I'm XNiczzz, a developer passionate about programming, interface design, and technology.
+
+PT: Olá! Sou XNiczzz, um desenvolvedor apaixonado por programação, design de interfaces e tecnologia.
+
+- EN: Lua and Luau Developer.
+- PT: Desenvolvedor Lua e Luau.
+- EN: Owner, Developer, and Founder of NCZM HUB.
+- PT: Proprietário, desenvolvedor e fundador do NCZM HUB.
+- EN: Roblox interface programming and development.
+- PT: Programação e desenvolvimento de interfaces para Roblox.
+- EN: UI/UX design and custom tools.
+- PT: Design de UI/UX e ferramentas personalizadas.
+- EN: Always exploring new technologies and building new projects.
+- PT: Sempre explorando novas tecnologias e desenvolvendo novos projetos.
+
+EN: My goal is to create useful, creative, and well-designed projects.
+
+PT: Meu objetivo é criar projetos úteis, criativos e bem elaborados.
+
+---
+
+Tech Stack | Tecnologias
+
+Programming Languages | Linguagens de programação
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=lua,js,ts,html,css,python&theme=dark" alt="Programming Languages"/>
+</div>Tools & Platforms | Ferramentas e plataformas
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=github,vscode,git,robloxstudio&theme=dark" alt="Tools and Platforms"/>
+</div>---
+
+Featured Projects | Projetos em destaque
+
+<div align="center"><a href="https://github.com/XNiczzz/UIS">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=XNiczzz&repo=UIS&theme=midnight-purple&hide_border=true" alt="UIS Repository"/>
+</a></div>---
+
+GitHub Statistics | Estatísticas do GitHub
+
+<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=XNiczzz&show_icons=true&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true" width="100%" alt="GitHub Stats"/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=XNiczzz&layout=compact&theme=midnight-purple&hide_border=true" width="100%" alt="Top Languages"/><img src="https://streak-stats.demolab.com?user=XNiczzz&theme=midnight-purple&hide_border=true" width="100%" alt="GitHub Streak"/></div>---
+
+<div align="center">Thanks for visiting! | Obrigado pela visita!
+
+<sub>Developed with dedication by XNiczzz.</sub>
+<sub>Desenvolvido com dedicação por XNiczzz.</sub>
+
+</div>
